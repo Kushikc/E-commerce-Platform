@@ -14,8 +14,8 @@ Logging and Error Handling: The system is designed for high reliability with ext
 
 Testing: The project maintains a high standard of code quality through a full suite of JUnit unit and integration tests, ensuring all features function as intended and the system remains stable with future updates.
 
-Getting Started
-Prerequisites
+Getting Started : 
+Prerequisites :-
 Java 17 or higher
 
 Maven
@@ -25,7 +25,7 @@ A relational database (MySQL)
 
 
 API Endpoints and Postman Workflow
-After running the application, the API will be accessible at http://localhost:8080/. All protected endpoints require a JWT token in the Authorization header in the format Bearer <your_generated_token_here>.
+After running the application, the API will be accessible at http://localhost:8087/. All protected endpoints require a JWT token in the Authorization header in the format Bearer <your_generated_token_here>.
 
 Authentication
 Register: POST /api/auth/register - Creates a new user account.
